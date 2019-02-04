@@ -1,4 +1,8 @@
 Welcome to the MobileReceptionAtlas wiki!
+## Todo
+- Device GPS coordinates
+- Sending GPS/signal data
+- Receiving/saving data server-side
 
 ### Datastructure
 ```
