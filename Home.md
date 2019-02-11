@@ -1,6 +1,6 @@
 Welcome to the MobileReceptionAtlas wiki!
 ## Todo
-- Device GPS coordinates
+- Device GPS coordinates (to review)
 - Sending GPS/signal data
 - Receiving/saving data server-side
 - Add *Back* button when viewing the map (instead of button *View map*)
